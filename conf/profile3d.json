@@ -2,18 +2,18 @@
     {
         "type": "normal",
         "fileName": "profile-red-theme.svg",
-        "backgroundColor": "#0d0000",
-        "foregroundColor": "#f5dcdc",
-        "strongColor": "#ff3b3b",
-        "weakColor": "#4d1a1a",
-        "radarColor": "#ff3b3b",
+        "backgroundColor": "#0d1117",
+        "foregroundColor": "#f0f6fc",
+        "strongColor": "#ff5252",
+        "weakColor": "#8b949e",
+        "radarColor": "#ff5252",
         "growingAnimation": true,
         "contribColors": [
-            "#1a0d0d",
-            "#4d1414",
-            "#8c1c1c",
-            "#c92a2a",
-            "#ff3b3b"
+            "#21262d",
+            "#7f1d1d",
+            "#b91c1c",
+            "#ef4444",
+            "#ff6b6b"
         ]
     }
 ]

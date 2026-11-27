@@ -23,7 +23,7 @@ jobs:
           SETTING_JSON: conf/profile3d.json
 
 
-             - name: Remove language circle from SVG
+      - name: Remove language circle from SVG
         run: |
           F=profile-3d-contrib/profile-red-theme.svg
           ls -la profile-3d-contrib/

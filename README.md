@@ -73,6 +73,6 @@ Proficiency
 
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rajsingh65145-a11y&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=rajsingh65145-a11y&limit=5&combine_all_yearly_contributions=true&hide_border=true&bg_color=0d0000&title_color=ff3b3b&text_color=f5dcdc&icon_color=ff3b3b)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=rajsingh65145-a11y&color=ff3b3b&style=flat-square&label=Profile+Views)

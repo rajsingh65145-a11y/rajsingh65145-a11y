@@ -15,7 +15,7 @@
 
 <img src="https://readme-jokes.vercel.app/api?theme=tokyonight" />
 
-
+[![rajsingh65145-a11y's GitHub worth](https://gitshine.com/card/rajsingh65145-a11y?layout=worth)](https://gitshine.com/worth/rajsingh65145-a11y)
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/harsh_singh_2674) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/RajSingh635964) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rajsingh65145@gmail.com)
 
